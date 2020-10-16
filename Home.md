@@ -1,3 +1,1 @@
-Welcome to the WebHook wiki!
-
-Yep, it's true!!!
+Page is Home, Action is edited, Event Type is gollum
